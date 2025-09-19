@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+li, a, button,input{
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 16px;
+    color: #e4dada;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background-color: #24252a;
+    
+}
+
+.logo{
+    cursor: pointer;
+    
+}
+
+.nav_links {
+    list-style: none;
+    
+}
+.nav_links li {
+    display: inline-block;
+    padding: 0px 5px;
+}
+
+.nav_links li a{
+    transition: all 0.25s;
+    
+}
+.nav_links li a:hover{
+    color: rgb(99, 182, 182);
+
+}
+button{
+    padding: 9px 25px;
+    background-color: rgb(115, 230, 230);
+    border: none;
+    border-radius: 45px;
+    cursor: pointer;
+    transition: all 0.25s;
+
+}
+button:hover {
+    background-color: rgb(11, 11, 11);
+}
+button:active{
+    border-radius: 0px;
+}
+
+.searchbar{
+    width: 50px;
+    border: none;
+    border-radius: 15px;
+    background-color: #e4dada;
+    transition: all 0.23s;
+}
+.searchbar:active{
+    border: none;
+    border-radius: 0px;
+}
+
+main{
+    margin-top: 15px;
+    min-height: 900px;
+    display: flex;
+    gap: 1px;
+
+    flex-wrap: wrap;
+    justify-content: center;
+    
+    align-content: center;
+    
+}
+.box{
+    
+    display: flex;
+    height: 200px;
+    border: none;
+    width: 400px;
+    border: none;
+
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+   
+    background-color: #085774;
+    font-size: 10px;
+    
+    font-family:Montserrat ;
+}
+
+.box1{
+    display: flex;
+    height: 200px;
+    border: none;
+    min-width: 100px;
+    max-width: 800px;
+    width: 800px;
+    border: none;
+    
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+   
+    background-color: #085774;
+    font-size: 10px;
+    border-radius: 10px;
+    font-family:Montser;
+
+    border-bottom-left-radius: 90px;
+
+    
+}
+
+

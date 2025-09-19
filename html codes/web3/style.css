@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+    pcolor: #11121a;
+    hcolor: #272832;
+    acolor: #0071FF;
+    tcolor: #c9c9c9;
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family: Montserrat;
+    color: #fafbfc;
+
+}
+body{
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: #11121a;
+}
+
+main{
+    padding: min(5em, 7%);
+}
+
+main p{
+    margin-top: .35em;
+}
+
+nav{
+    background-color: #11121a;
+    border-bottom: 1px solid #0f36f7;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+.home{
+    margin-right: auto;
+}
+
+nav a{
+    display: flex;
+    text-decoration: none;
+    color: #fafbfc;
+    padding: 1em 2em;
+    transition: all 150ms ease;
+
+}
+nav a:hover{
+    background-color: #c9c9c9;
+
+}
+nav a.activelink{
+    border-bottom: 2px solid #c9c9c9;
+}
+nav a.accentlink{
+    background-color: #0071FF;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
